@@ -1,0 +1,43 @@
+body{
+
+    margin: 0px;
+
+    
+}
+
+#root{
+
+    height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background-color: pink;
+
+}
+
+#butt{
+    display: flex;
+
+    justify-content: space-between;
+    
+}
+
+button{
+
+    background-color: palevioletred;
+}
+
+#box{
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background-color: pink;
+}
